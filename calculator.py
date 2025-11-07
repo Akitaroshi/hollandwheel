@@ -9,7 +9,7 @@ class Calculator:
         self.window.geometry("300x400")
         self.window.resizable(False, False)
 
-        self.display = tk.Entry(self.window, font=('Arial', 20), justify='right')
+        self.display = tk.Entry(self.window, font=('Jura', 20), justify='left')
         self.display.grid(row=0, column=0, columnspan=4, sticky='nsew', padx=10, pady=10)
 
         buttons = [
